@@ -1,0 +1,15 @@
+{
+  "students": [
+    {
+      "id": "1769",
+      "fullName": "U2FsdGVkX18+TLvji/qxW43NJSMS21XfL2gQvEhCwGg=",
+      "email": "U2FsdGVkX1+bzkgQHLT7J4PWPoczjMq9dnxscBzd6ekQrTzzCoYGb8XJmoMYWfET",
+      "phone": "U2FsdGVkX1/OKA2j6oXRIf9Y3LA2IYTbv4JZpVkaSWc=",
+      "dob": "U2FsdGVkX19p9Odnb8Ssd0dcNdVmZYEmY2MPI2+HkDQ=",
+      "gender": "U2FsdGVkX18APKN2oJt/skDVD5EuQ5nzO1DVX3zvW8I=",
+      "address": "U2FsdGVkX18c2+o+hFKdjV2PCO1Hd54qJiLlwvJDaTzWFCMmH6+2rhM/q07lfCC1",
+      "course": "U2FsdGVkX1+nf8ZtNszjwfRg7ADBNCo0QobnmGcSsfNr7T5AiW9FT4vdxGsfSKjh",
+      "password": "U2FsdGVkX18Ue45dWdk9nJlbH/ypqJWMNSTbAVls6eE="
+    }
+  ]
+}
